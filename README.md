@@ -22,7 +22,8 @@
 The analyzer displays the predicted star rating, sentiment category, model confidence, and probability distribution across all five rating classes.
 
 <p align="center">
-  <img src="assets/prediction-results.webp" alt="ReviewSense AI prediction results showing a 5 out of 5 rating, positive sentiment, 95.55% confidence, and rating probability distribution" width="95%">
+  <img width="1741" height="972" alt="Screenshot 2026-12-28 061058" src="https://github.com/user-attachments/assets/8df7d90e-2c39-4cf7-8db3-5eb0fb569e01" />
+
 </p>
 
 ### Model Performance Dashboard
@@ -30,8 +31,11 @@ The analyzer displays the predicted star rating, sentiment category, model confi
 The performance dashboard presents the evaluation metrics and confusion matrix for the trained SimpleRNN model.
 
 <p align="center">
-  <img src="assets/model-performance-dashboard.webp" alt="ReviewSense AI model performance dashboard showing accuracy, precision, recall, F1 score, MAE, exact accuracy, within-one-star accuracy, and confusion matrix" width="95%">
+  <img width="1773" height="970" alt="Screenshot 2026-12-28 060834" src="https://github.com/user-attachments/assets/440bb6af-5183-49c1-bd38-c38dabecd251" />
+
 </p>
+<img width="1280" height="937" alt="Screenshot 2026-12-28 060907" src="https://github.com/user-attachments/assets/a92d59af-d7dc-4a4d-a1da-d2d9fac1b69b" />
+
 
 ---
 
