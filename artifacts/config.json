@@ -1,0 +1,10 @@
+{
+    "max_words": 20000,
+    "max_length": 150,
+    "embedding_dim": 64,
+    "rnn_units": 64,
+    "num_classes": 5,
+    "padding": "post",
+    "truncating": "post",
+    "oov_token": "<OOV>"
+}

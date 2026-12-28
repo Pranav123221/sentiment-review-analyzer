@@ -1,0 +1,21 @@
+{
+    "total_reviews": 19353,
+    "average_review_length": 49.5,
+    "median_review_length": 28.0,
+    "max_review_length": 1511,
+    "min_review_length": 1,
+    "rating_distribution": {
+        "1": 1883,
+        "2": 1196,
+        "3": 1902,
+        "4": 2973,
+        "5": 11399
+    },
+    "review_length_distribution": {
+        "0-20": 7822,
+        "21-50": 5763,
+        "51-100": 3323,
+        "101-200": 1781,
+        "200+": 664
+    }
+}
