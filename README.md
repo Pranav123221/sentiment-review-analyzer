@@ -16,6 +16,7 @@
 ---
 
 ## Application Preview
+Live deployed: https://sentiment-review-analyzer-dwyjtpkadpdcjkwdn2nwg8.streamlit.app/
 
 ### Prediction Results
 
